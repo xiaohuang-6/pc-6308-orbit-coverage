@@ -1,0 +1,9 @@
+Re 4000 radial order count 1 bounds 13 12 6
+Re 8000 radial order count 1 bounds 14 14 8
+Re 16000 radial order count 1 bounds 14 13 8
+Re 32000 radial order count 1 bounds 13 13 7
+Re 4000 radial order count 2 bounds 2 1 1
+Re 8000 radial order count 2 bounds 6 5 2
+Re 16000 radial order count 2 bounds 11 10 4
+Re 32000 radial order count 2 bounds 11 11 5
+PASS all 144 eigenvalue intervals and bipartite bound constants
